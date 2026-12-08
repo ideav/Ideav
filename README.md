@@ -28,7 +28,7 @@ roles and grants are configured, not coded. [See it in action](https://www.youtu
 
 | Repository | What it is |
 |---|---|
-| [crm](https://github.com/ideav/crm) | Front-end of the current Integram: workspaces, the table component, CRM templates, MCP server |
+| [integram](https://github.com/ideav/integram) | Open distribution of the current Integram: engine, workspaces, the table component, base templates |
 | [backlogram](https://github.com/ideav/backlogram) | Product sites and landing pages: integram-ai.online, excel-to-app.ru and more |
 | [gram-mobile](https://github.com/ideav/gram-mobile) | Integram mobile app, React Native |
 | [connector](https://github.com/ideav/connector) | Pull data into Integram from MySQL, PostgreSQL, Oracle and MS SQL Server |
